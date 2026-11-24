@@ -6,18 +6,19 @@
 
 ---
 
-## 🛠️ Industrial Optimization Series (Open-Source & Web Tools)
+## 🛠️ Industrial Optimization Series (Live Web Workbenches)
 
 Real-time, client-side least-cost formulation engines designed for metallurgists, plant engineers, and materials technologists. Zero server latency, full recipe privacy, and deterministic safety vetoes.
 
-| Tool / Repository | Domain & Application | Core Solver & Constraints | Status |
+| Tool / Workbench | Domain & Application | Core Solver & Constraints | Live URL & Status |
 | :--- | :--- | :--- | :--- |
-| **[foundry-charge-optimizer](https://github.com/GPSX-LAB/foundry-charge-optimizer)** | Induction & EAF Foundry Melting (`GJL-250`, `GJS-500-7`, `WCB`) | Metallic charge yield, elemental recovery (`C, Si, Mn`), late ferroalloy trim (`FeSi75`, `FeMn78`), and hard vetoes on `CE%`, `S`, `P`, and tramp `Cr`. | **Live** |
-| **`coal-blend-optimizer`** | Coking & Thermal Power Plants | Multi-coal linear optimization coupling raw coal pricing with coke strength (`CSR`, `M40`), ash fusion temperature (`ST`), and byproduct gas/tar yields. | *In Development* |
-| **`concrete-mix-optimizer`** | Ready-Mix Concrete Batching | Aggregate moisture compensation, cementitious substitution (`Fly Ash`, `Slag`), and compressive strength cost minimization. | *Planned* |
-| **`feed-formulation-optimizer`** | Livestock & Pet Food Manufacturing | Least-cost nutritional formulation under amino acid, energy, and raw ingredient inventory bounds. | *Planned* |
+| **[Foundry Charge Optimizer](https://gpsx.io/foundry/)** (`foundry-charge-optimizer`) | Induction & EAF Foundry Melting (`GJL-250`, `GJS-500-7`, `WCB`) | Metallic charge yield, elemental recovery (`C, Si, Mn`), late ferroalloy trim (`FeSi75`, `FeMn78`), and hard vetoes on `CE%`, `S`, `P`, and tramp `Cr`. | **[gpsx.io/foundry/](https://gpsx.io/foundry/) · Live** |
+| **[Concrete Mix Optimizer](https://gpsx.io/concrete/)** (`concrete-mix-optimizer`) | Ready-Mix Concrete Batching | Absolute-volume balance, aggregate moisture compensation, cementitious substitution (`Fly Ash`, `Slag`), and compressive strength / `W/B` gates. | **[gpsx.io/concrete/](https://gpsx.io/concrete/) · Live** |
+| **[Coal Blend Optimizer](https://gpsx.io/coal/)** (`coal-blend-optimizer`) | Coking & Thermal Power Plants | Multi-coal linear optimization coupling pricing with ash fusion temperature (`ST`), `SO₂` limits, alkali fouling, and coke strength (`CSR`, `M40`). | **[gpsx.io/coal/](https://gpsx.io/coal/) · Live** |
+| **[Feed Formulation Optimizer](https://gpsx.io/feed/)** (`feed-formulation-optimizer`) | Livestock & Pet Food Manufacturing | Least-cost `NRC/AAFCO` nutritional formulation under amino acid ratios, `Ca:P` balance, mycotoxin safety caps, and inventory bounds. | **[gpsx.io/feed/](https://gpsx.io/feed/) · Live** |
+| **[CNC Cost Optimizer](https://gpsx.io/cnc/)** (`cnc-cost-optimizer`) | Sheet Metal Nesting & CNC Machining | 2D sheet nesting with kerf/margin compensation, laser & milling feed optimization, spindle power limits, and tool-life cost minimization. | **[gpsx.io/cnc/](https://gpsx.io/cnc/) · Live** |
 
-👉 **Launch Live Interactive Tools:** [https://gpsx.io](https://gpsx.io)
+👉 **Launch Live Interactive Suite:** [https://gpsx.io](https://gpsx.io)
 
 ---
 
