@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="340" viewBox="0 0 1040 340" role="img" aria-labelledby="svg-title">
+<title id="svg-title">GPSX LAB Verified Engineering Metrics</title>
+<defs>
+  <clipPath id="org-metrics-clip"><rect x="0" y="0" width="1040" height="340" rx="16"/></clipPath>
+  <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+    <path d="M0 1 L9 5 L0 9 Z" fill="#2563eb"/>
+  </marker>
+  <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+    <path d="M0 1 L9 5 L0 9 Z" fill="#0f766e"/>
+  </marker>
+  <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+    <path d="M0 1 L9 5 L0 9 Z" fill="#b45309"/>
+  </marker>
+  <marker id="arr-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+    <path d="M0 1 L9 5 L0 9 Z" fill="#475569"/>
+  </marker>
+</defs>
+<g clip-path="url(#org-metrics-clip)" font-family="Arial, -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif">
+  <rect x="0" y="0" width="1040" height="340" rx="16" fill="#f4f7fb" stroke="#c8dcf7" stroke-width="1.5"/>
+  <rect x="0" y="0" width="1040" height="64" fill="#102d5d"/>
+  <rect x="20" y="20" width="8" height="24" rx="4" fill="#38bdf8"/>
+  <text x="40" y="31" font-size="18" font-weight="700" fill="#ffffff">GPSX LAB — Verified Engineering Scope &amp; Parity Metrics</text>
+  <text x="40" y="49" font-size="12" fill="#bfdbfe">Repository-backed facts across ProtoAlign, TraceForge, and Open Industrial LP Benchmarks</text>
+  <rect x="24" y="84" width="316" height="236" rx="12" fill="#ffffff" stroke="#ccdbef" stroke-width="1.5"/>
+  <rect x="24" y="84" width="316" height="6" rx="3" fill="#2563eb"/>
+  <text x="40" y="114" font-size="15.5" font-weight="700" fill="#102d5d">ProtoAlign</text>
+  <text x="40" y="132" font-size="11.5" fill="#475569">Hardware Definition Workbench (v0.1.0)</text>
+  <rect x="40" y="146" width="284" height="34" rx="6" fill="#eff6ff" stroke="#e2e8f0"/>
+  <rect x="40" y="146" width="4" height="34" rx="2" fill="#2563eb"/>
+  <text x="52" y="167" font-size="11.5" font-weight="600" fill="#334155">Synced Views</text>
+  <text x="314" y="167" font-size="10.5" font-family="Menlo, Consolas, 'SFMono-Regular', monospace" font-weight="700" text-anchor="end" fill="#1d4ed8">6 Engines</text>
+  <rect x="40" y="188" width="284" height="34" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+  <rect x="40" y="188" width="4" height="34" rx="2" fill="#2563eb"/>
+  <text x="52" y="209" font-size="11.5" font-weight="600" fill="#334155">Source of Truth</text>
+  <text x="314" y="209" font-size="10.5" font-family="Menlo, Consolas, 'SFMono-Regular', monospace" font-weight="700" text-anchor="end" fill="#0f172a">1 ProductSpec</text>
+  <rect x="40" y="230" width="284" height="34" rx="6" fill="#f0fdfa" stroke="#e2e8f0"/>
+  <rect x="40" y="230" width="4" height="34" rx="2" fill="#0f766e"/>
+  <text x="52" y="251" font-size="11.5" font-weight="600" fill="#334155">Unit Test Suites</text>
+  <text x="314" y="251" font-size="10.5" font-family="Menlo, Consolas, 'SFMono-Regular', monospace" font-weight="700" text-anchor="end" fill="#0f766e">8 tsx Suites</text>
+  <rect x="40" y="272" width="284" height="34" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+  <rect x="40" y="272" width="4" height="34" rx="2" fill="#2563eb"/>
+  <text x="52" y="293" font-size="11.5" font-weight="600" fill="#334155">Spec Output</text>
+  <text x="314" y="293" font-size="10.5" font-family="Menlo, Consolas, 'SFMono-Regular', monospace" font-weight="700" text-anchor="end" fill="#0f172a">Offline HTML+3D</text>
+  <rect x="362" y="84" width="316" height="236" rx="12" fill="#ffffff" stroke="#ccdbef" stroke-width="1.5"/>
+  <rect x="362" y="84" width="316" height="6" rx="3" fill="#b45309"/>
+  <text x="378" y="114" font-size="15.5" font-weight="700" fill="#102d5d">TraceForge</text>
+  <text x="378" y="132" font-size="11.5" fill="#475569">KiCad 10 Open-Core Router &amp; DRC</text>
+  <rect x="378" y="146" width="284" height="34" rx="6" fill="#fffbeb" stroke="#e2e8f0"/>
+  <rect x="378" y="146" width="4" height="34" rx="2" fill="#b45309"/>
+  <text x="390" y="167" font-size="11.5" font-weight="600" fill="#334155">OSS Corpus</text>
+  <text x="652" y="167" font-size="10.5" font-family="Menlo, Consolas, 'SFMono-Regular', monospace" font-weight="700" text-anchor="end" fill="#b45309">14 KiCad Boards</text>
+  <rect x="378" y="188" width="284" height="34" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+  <rect x="378" y="188" width="4" height="34" rx="2" fill="#b45309"/>
+  <text x="390" y="209" font-size="11.5" font-weight="600" fill="#334155">Layer Split</text>
+  <text x="652" y="209" font-size="10.5" font-family="Menlo, Consolas, 'SFMono-Regular', monospace" font-weight="700" text-anchor="end" fill="#0f172a">3x2L · 9x4L · 2x6L</text>
+  <rect x="378" y="230" width="284" height="34" rx="6" fill="#f0fdfa" stroke="#e2e8f0"/>
+  <rect x="378" y="230" width="4" height="34" rx="2" fill="#0f766e"/>
+  <text x="390" y="251" font-size="11.5" font-weight="600" fill="#334155">CLI Subcommands</text>
+  <text x="652" y="251" font-size="10.5" font-family="Menlo, Consolas, 'SFMono-Regular', monospace" font-weight="700" text-anchor="end" fill="#0f766e">7 Commands</text>
+  <rect x="378" y="272" width="284" height="34" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+  <rect x="378" y="272" width="4" height="34" rx="2" fill="#b45309"/>
+  <text x="390" y="293" font-size="11.5" font-weight="600" fill="#334155">Contract / Oracle</text>
+  <text x="652" y="293" font-size="10.5" font-family="Menlo, Consolas, 'SFMono-Regular', monospace" font-weight="700" text-anchor="end" fill="#0f172a">IR v1 / kicad-cli</text>
+  <rect x="700" y="84" width="316" height="236" rx="12" fill="#ffffff" stroke="#ccdbef" stroke-width="1.5"/>
+  <rect x="700" y="84" width="316" height="6" rx="3" fill="#0f766e"/>
+  <text x="716" y="114" font-size="15.5" font-weight="700" fill="#102d5d">Industrial LP Suite</text>
+  <text x="716" y="132" font-size="11.5" fill="#475569">5-Industry Solver &amp; Parity Benchmarks</text>
+  <rect x="716" y="146" width="284" height="34" rx="6" fill="#f0fdfa" stroke="#e2e8f0"/>
+  <rect x="716" y="146" width="4" height="34" rx="2" fill="#0f766e"/>
+  <text x="728" y="167" font-size="11.5" font-weight="600" fill="#334155">Live Workbenches</text>
+  <text x="990" y="167" font-size="10.5" font-family="Menlo, Consolas, 'SFMono-Regular', monospace" font-weight="700" text-anchor="end" fill="#0f766e">5 Industries</text>
+  <rect x="716" y="188" width="284" height="34" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+  <rect x="716" y="188" width="4" height="34" rx="2" fill="#0f766e"/>
+  <text x="728" y="209" font-size="11.5" font-weight="600" fill="#334155">Max Diff vs HiGHS</text>
+  <text x="990" y="209" font-size="10.5" font-family="Menlo, Consolas, 'SFMono-Regular', monospace" font-weight="700" text-anchor="end" fill="#0f172a">&lt;= 3.39e-16</text>
+  <rect x="716" y="230" width="284" height="34" rx="6" fill="#eff6ff" stroke="#e2e8f0"/>
+  <rect x="716" y="230" width="4" height="34" rx="2" fill="#2563eb"/>
+  <text x="728" y="251" font-size="11.5" font-weight="600" fill="#334155">JS Median Solve</text>
+  <text x="990" y="251" font-size="10.5" font-family="Menlo, Consolas, 'SFMono-Regular', monospace" font-weight="700" text-anchor="end" fill="#1d4ed8">0.007-0.039 ms</text>
+  <rect x="716" y="272" width="284" height="34" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+  <rect x="716" y="272" width="4" height="34" rx="2" fill="#0f766e"/>
+  <text x="728" y="293" font-size="11.5" font-weight="600" fill="#334155">Server Uploads</text>
+  <text x="990" y="293" font-size="10.5" font-family="Menlo, Consolas, 'SFMono-Regular', monospace" font-weight="700" text-anchor="end" fill="#0f172a">0 (Client-Side)</text>
+</g>
+</svg>

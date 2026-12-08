@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="520" viewBox="0 0 1040 520" role="img" aria-labelledby="svg-title">
+<title id="svg-title">GPSX LAB Deterministic Engineering Architecture</title>
+<defs>
+  <clipPath id="org-arch-clip"><rect x="0" y="0" width="1040" height="520" rx="16"/></clipPath>
+  <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+    <path d="M0 1 L9 5 L0 9 Z" fill="#2563eb"/>
+  </marker>
+  <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+    <path d="M0 1 L9 5 L0 9 Z" fill="#0f766e"/>
+  </marker>
+  <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+    <path d="M0 1 L9 5 L0 9 Z" fill="#b45309"/>
+  </marker>
+  <marker id="arr-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+    <path d="M0 1 L9 5 L0 9 Z" fill="#475569"/>
+  </marker>
+</defs>
+<g clip-path="url(#org-arch-clip)" font-family="Arial, -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif">
+  <rect x="0" y="0" width="1040" height="520" rx="16" fill="#f4f7fb" stroke="#c8dcf7" stroke-width="1.5"/>
+  <rect x="0" y="0" width="1040" height="64" fill="#102d5d"/>
+  <rect x="20" y="20" width="8" height="24" rx="4" fill="#38bdf8"/>
+  <text x="40" y="31" font-size="18" font-weight="700" fill="#ffffff">GPSX LAB — Deterministic Engineering Architecture</text>
+  <text x="40" y="49" font-size="12" fill="#bfdbfe">Hardware/EDA Tooling &amp; Browser-Native Industrial Optimization under Versioned Contracts</text>
+  <rect x="24" y="84" width="484" height="194" rx="12" fill="#ffffff" stroke="#ccdbef" stroke-width="1.5"/>
+  <rect x="24" y="84" width="484" height="6" rx="3" fill="#2563eb"/>
+  <text x="40" y="114" font-size="14.5" font-weight="700" fill="#0f172a">Hardware &amp; EDA Tooling</text>
+  <rect x="417.0" y="98" width="79.0" height="22" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="456.5" y="113" font-size="10.5" font-family="Menlo, Consolas, 'SFMono-Regular', monospace" font-weight="700" text-anchor="middle" fill="#2563eb">MIT · OSS</text>
+  <text x="40" y="133" font-size="11.5" fill="#475569">Deterministic concept alignment, routing &amp; DRC</text>
+  <circle cx="46" cy="152" r="2.5" fill="#2563eb"/>
+  <text x="56" y="156" font-size="11.5" fill="#334155">protoalign — Single ProductSpec JSON across 6 views</text>
+  <circle cx="46" cy="172" r="2.5" fill="#2563eb"/>
+  <text x="56" y="176" font-size="11.5" fill="#334155">Three.js 3D enclosure, Rough.js sketch &amp; PCB check</text>
+  <circle cx="46" cy="192" r="2.5" fill="#2563eb"/>
+  <text x="56" y="196" font-size="11.5" fill="#334155">traceforge — KiCad 10 adapter &amp; JSON IR v1.0</text>
+  <circle cx="46" cy="212" r="2.5" fill="#2563eb"/>
+  <text x="56" y="216" font-size="11.5" fill="#334155">14-board OSS KiCad corpus + differential DRC</text>
+  <rect x="532" y="84" width="484" height="194" rx="12" fill="#ffffff" stroke="#ccdbef" stroke-width="1.5"/>
+  <rect x="532" y="84" width="484" height="6" rx="3" fill="#0f766e"/>
+  <text x="548" y="114" font-size="14.5" font-weight="700" fill="#0f172a">Industrial Process Optimization</text>
+  <rect x="939.0" y="98" width="65.0" height="22" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="971.5" y="113" font-size="10.5" font-family="Menlo, Consolas, 'SFMono-Regular', monospace" font-weight="700" text-anchor="middle" fill="#0f766e">gpsx.io</text>
+  <text x="548" y="133" font-size="11.5" fill="#475569">Zero-dependency browser LP solvers &amp; parity suite</text>
+  <circle cx="554" cy="152" r="2.5" fill="#0f766e"/>
+  <text x="564" y="156" font-size="11.5" fill="#334155">open-industrial-lp-benchmarks — 5-industry suite</text>
+  <circle cx="554" cy="172" r="2.5" fill="#0f766e"/>
+  <text x="564" y="176" font-size="11.5" fill="#334155">SciPy HiGHS vs JS 2-Phase Simplex (&lt;= 3.39e-16)</text>
+  <circle cx="554" cy="192" r="2.5" fill="#0f766e"/>
+  <text x="564" y="196" font-size="11.5" fill="#334155">gpsx.io Live Suite — Foundry, Concrete, Coal, Feed, CNC</text>
+  <circle cx="554" cy="212" r="2.5" fill="#0f766e"/>
+  <text x="564" y="216" font-size="11.5" fill="#334155">Client-side execution: zero uploads, safety vetoes</text>
+  <line x1="266" y1="278" x2="266" y2="308" stroke="#2563eb" stroke-width="2" marker-end="url(#arr-blue)"/>
+  <line x1="774" y1="278" x2="774" y2="308" stroke="#0f766e" stroke-width="2" marker-end="url(#arr-teal)"/>
+  <circle cx="266" cy="282" r="4" fill="#2563eb"><animate attributeName="cy" values="280;306;280" dur="2.6s" repeatCount="indefinite"/></circle>
+  <circle cx="774" cy="282" r="4" fill="#0f766e"><animate attributeName="cy" values="280;306;280" dur="2.6s" begin="0.8s" repeatCount="indefinite"/></circle>
+  <rect x="24" y="314" width="992" height="84" rx="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
+  <text x="42" y="339" font-size="14" font-weight="700" fill="#102d5d">Versioned Contract Boundaries (Decoupling UI, AI Edges &amp; Deterministic Solvers)</text>
+  <rect x="42" y="353" width="300" height="32" rx="8" fill="#ffffff" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="192.0" y="373" font-size="11" font-family="Menlo, Consolas, 'SFMono-Regular', monospace" font-weight="700" text-anchor="middle" fill="#2563eb">ProductSpec JSON · SpecPatch</text>
+  <rect x="370" y="353" width="300" height="32" rx="8" fill="#ffffff" stroke="#0f766e" stroke-width="1.2"/>
+  <text x="520.0" y="373" font-size="11" font-family="Menlo, Consolas, 'SFMono-Regular', monospace" font-weight="700" text-anchor="middle" fill="#0f766e">JSON IR v1.0 · BoardIr / Result</text>
+  <rect x="698" y="353" width="300" height="32" rx="8" fill="#ffffff" stroke="#b45309" stroke-width="1.2"/>
+  <text x="848.0" y="373" font-size="11" font-family="Menlo, Consolas, 'SFMono-Regular', monospace" font-weight="700" text-anchor="middle" fill="#b45309">LP Matrix JSON · 2-Phase Simplex</text>
+  <line x1="266" y1="398" x2="266" y2="428" stroke="#475569" stroke-width="2" marker-end="url(#arr-navy)"/>
+  <line x1="774" y1="398" x2="774" y2="428" stroke="#475569" stroke-width="2" marker-end="url(#arr-navy)"/>
+  <rect x="24" y="434" width="992" height="66" rx="12" fill="#102d5d"/>
+  <text x="44" y="460" font-size="14" font-weight="700" fill="#ffffff">Differential Verification &amp; Local-First Execution Core</text>
+  <text x="44" y="482" font-size="11" font-family="Menlo, Consolas, 'SFMono-Regular', monospace" fill="#93c5fd">8 tsx Suites (ProtoAlign)  |  14-Board Diff DRC vs kicad-cli (TraceForge)  |  50x HiGHS Parity (LP Benchmarks)</text>
+</g>
+</svg>
