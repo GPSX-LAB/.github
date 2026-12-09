@@ -6,9 +6,9 @@
 
 <p align="center">
   <a href="https://gpsx.io"><img alt="gpsx.io" src="https://img.shields.io/badge/suite-gpsx.io-2563eb?style=for-the-badge&labelColor=111827"></a>
-  <a href="https://github.com/orgs/GPSX-LAB/repositories?type=public"><img alt="OSS Repos" src="https://img.shields.io/badge/open%20source-3%20MIT%20repos-374151?style=for-the-badge&labelColor=111827"></a>
+  <a href="https://github.com/orgs/GPSX-LAB/repositories?type=public"><img alt="OSS Repos" src="https://img.shields.io/badge/open%20source-4%20MIT%20repos-374151?style=for-the-badge&labelColor=111827"></a>
   <a href="https://gpsx.io/#pricing"><img alt="Workbenches" src="https://img.shields.io/badge/live%20solvers-5%20industries-374151?style=for-the-badge&labelColor=111827"></a>
-  <a href="https://github.com/GPSX-LAB/traceforge"><img alt="KiCad Corpus" src="https://img.shields.io/badge/KiCad%20corpus-14%20OSS%20boards-374151?style=for-the-badge&labelColor=111827"></a>
+  <a href="https://github.com/GPSX-LAB/open-pcb-routing-benchmarks"><img alt="KiCad Corpus" src="https://img.shields.io/badge/KiCad%20corpus-14%20OSS%20boards-374151?style=for-the-badge&labelColor=111827"></a>
   <a href="https://gpsx.io/terms"><img alt="Entity" src="https://img.shields.io/badge/GPSX%20LAB%20LLC-Wyoming%20USA-374151?style=for-the-badge&labelColor=111827"></a>
 </p>
 
@@ -32,6 +32,7 @@
 | :--- | :--- | :--- | :--- |
 | **[protoalign](https://github.com/GPSX-LAB/protoalign)** | Hardware Product Definition & Concept Alignment | Single `ProductSpec` JSON source of truth syncing Three.js 3D enclosure & exploded views, Rough.js engineering sketches, PCB spatial/clearance checks, screen UX simulator, bounded ReAct design chat, and standalone offline HTML spec export. | `TypeScript` · `MIT` |
 | **[traceforge](https://github.com/GPSX-LAB/traceforge)** | KiCad 10 PCB Routing & DRC Verification (Open-Core) | Deterministic KiCad 10 `pcbnew` adapter, versioned EDA-agnostic JSON IR v1 spec (`schema_version = "1.0"`), 14-board open-source KiCad benchmark corpus, differential DRC harness (`verify-drc` vs `kicad-cli pcb drc`), and installer for the precompiled Rust routing core (`router-cli`). | `Python` · `MIT` |
+| **[open-pcb-routing-benchmarks](https://github.com/GPSX-LAB/open-pcb-routing-benchmarks)** | Router-Agnostic KiCad 10 PCB Benchmarks | 14 pinned open-source KiCad boards (2L/4L/6L, `14/14` KiCad `10.0.6` Human Oracle pass), deterministic `kicad-cli pcb drc` + `99 mm` DRU canary judge, `S1`/`S2` copper stripping, JLCPCB DFM checks, and pluggable runner adapters (Oracle, FreeRouting, TraceForge, custom CLI). | `Python` · `MIT` |
 | **[open-industrial-lp-benchmarks](https://github.com/GPSX-LAB/open-industrial-lp-benchmarks)** | Industrial Linear Programming Verification | Reproducible 5-industry LP benchmark suite (foundry, coal, concrete, feed, CNC) comparing SciPy HiGHS against a zero-dependency browser JS 2-Phase Simplex solver (`<= 3.39e-16` max relative objective diff), with a **[Live GitHub Pages Runner](https://gpsx-lab.github.io/open-industrial-lp-benchmarks/)**. | `JavaScript` / `Python` · `MIT` |
 
 ---
