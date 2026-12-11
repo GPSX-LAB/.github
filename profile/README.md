@@ -1,8 +1,8 @@
 # GPSX LAB
 
-[Open Source](#open-source-repositories) · [Live Suite](#industrial-optimization-suite-gpsxio) · [Architecture](#architecture) · [Metrics](#verified-engineering-metrics) · [Connect](#connect--commercial-inquiries)
+[Open Source](#open-source-repositories) · [Live Suite](#industrial-optimization-suite-gpsxio) · [Architecture](#architecture) · [Metrics](#verified-engineering-metrics) · [Connect](#connect-and-commercial-inquiries)
 
-![GPSX LAB — Deterministic Hardware/EDA Tooling & Industrial Optimization](./assets/gpsx-lab-banner.png)
+![GPSX LAB Deterministic Hardware/EDA Tooling and Industrial Optimization](./assets/gpsx-lab-banner.png)
 
 <p align="center">
   <a href="https://gpsx.io"><img alt="gpsx.io" src="https://img.shields.io/badge/suite-gpsx.io-2563eb?style=for-the-badge&labelColor=111827"></a>
@@ -12,44 +12,44 @@
   <a href="https://gpsx.io/terms"><img alt="Entity" src="https://img.shields.io/badge/GPSX%20LAB%20LLC-Wyoming%20USA-374151?style=for-the-badge&labelColor=111827"></a>
 </p>
 
-**GPSX LAB LLC** ([gpsx.io](https://gpsx.io)) builds deterministic, local-first engineering software across two lines: **Hardware & EDA Tooling** (concept alignment, KiCad 10 PCB routing adapters, and differential DRC verification) and **Industrial Process Optimization** (zero-dependency, browser-native linear programming workbenches).
+**GPSX LAB LLC** ([gpsx.io](https://gpsx.io)) builds local-first engineering software in two areas: **Hardware and EDA Tooling** (early product spec alignment, KiCad 10 PCB routing bridges, and open routing benchmarks) and **Industrial Process Optimization** (browser-native linear programming workbenches with zero external dependencies).
 
-- **Axiom 1 — Deterministic Math First, AI at the Edges**: Solvers, DRC kernels, and geometry checks execute deterministically; LLMs are bounded to unstructured parsing, typed patch proposals, and diagnostic explanations.
-- **Axiom 2 — Versioned Contract Boundaries**: Explicit schemas (`ProductSpec` JSON in OhMyHardware, `JSON IR v1.0` in TraceForge, and standard LP matrices in Benchmarks) decouple UI, verification, and solver cores.
-- **Axiom 3 — Local-First & Differentially Verified**: Browser-native solvers and reference oracles (`SciPy HiGHS`, `kicad-cli pcb drc`) keep proprietary recipes and PCB layouts private and reproducible.
+- **Math Solvers First, Bounded AI**: Solvers, geometry clearance checks, and DRC rules run deterministically. LLMs only parse unstructured text, propose typed `SpecPatch` edits, or explain diagnostics.
+- **Explicit Data Contracts**: Versioned schemas (`ProductSpec` JSON in OhMyHardware, `JSON IR v1.0` in TraceForge, and standard LP matrices in Benchmarks) separate UI, verification, and solver cores.
+- **Local-First Verification**: Solvers run on your machine or inside your browser tab, checked against reference oracles (`SciPy HiGHS` and `kicad-cli pcb drc`), so proprietary plant recipes and PCB layouts stay private.
 
 ---
 
 ## Architecture
 
-![GPSX LAB — Deterministic Engineering Architecture](./assets/gpsx-ecosystem-architecture.svg)
+![GPSX LAB Deterministic Engineering Architecture](./assets/gpsx-ecosystem-architecture.svg)
 
 ---
 
 ## Open-Source Repositories
 
-| Repository | Domain | Highlights | Stack & License |
+| Repository | Domain | What It Solves | Stack & License |
 | :--- | :--- | :--- | :--- |
-| **[ohmyhardware](https://github.com/GPSX-LAB/ohmyhardware)** | Hardware Product Definition & Concept Alignment | Single `ProductSpec` JSON source of truth syncing Three.js 3D enclosure & exploded views, Rough.js engineering sketches, PCB spatial/clearance checks, screen UX simulator, bounded ReAct design chat, and standalone offline HTML spec export. | `TypeScript` · `MIT` |
-| **[traceforge](https://github.com/GPSX-LAB/traceforge)** | KiCad 10 PCB Routing Adapter & DRC Verification | Deterministic KiCad 10 `pcbnew` adapter, versioned EDA-agnostic JSON IR v1 spec (`schema_version = "1.0"`), 14-board open-source KiCad benchmark corpus, differential DRC harness (`verify-drc` vs `kicad-cli pcb drc`), and CLI installer for the native `router-cli` engine. | `Python` · `MIT` |
-| **[open-pcb-routing-benchmarks](https://github.com/GPSX-LAB/open-pcb-routing-benchmarks)** | Router-Agnostic KiCad 10 PCB Benchmarks | 14 pinned open-source KiCad boards (2L/4L/6L, `14/14` KiCad `10.0.6` Human Oracle pass), deterministic `kicad-cli pcb drc` + `99 mm` DRU canary judge, `S1`/`S2` copper stripping, JLCPCB DFM checks, and pluggable runner adapters (Oracle, FreeRouting, TraceForge, custom CLI). | `Python` · `MIT` |
-| **[open-industrial-lp-benchmarks](https://github.com/GPSX-LAB/open-industrial-lp-benchmarks)** | Industrial Linear Programming Verification | Reproducible 5-industry LP benchmark suite (foundry, coal, concrete, feed, CNC) comparing SciPy HiGHS against a zero-dependency browser JS 2-Phase Simplex solver (`<= 3.39e-16` max relative objective diff), with a **[Live GitHub Pages Runner](https://gpsx-lab.github.io/open-industrial-lp-benchmarks/)**. | `JavaScript` / `Python` · `MIT` |
+| **[ohmyhardware](https://github.com/GPSX-LAB/ohmyhardware)** | Early Hardware Product Alignment | Syncs 3D enclosures, 2D engineering sketches, PCB clearance checks, screen UX states, and offline HTML spec exports from one `ProductSpec` JSON file. | `TypeScript` · `MIT` |
+| **[traceforge](https://github.com/GPSX-LAB/traceforge)** | KiCad 10 Routing Bridge | Exports KiCad 10 boards to `JSON IR v1.0`, stages `.kicad_pcb`/`.kicad_pro`/`.kicad_dru` safely in `/tmp`, writes routes back into KiCad, and cross-checks against `kicad-cli` DRC. | `Python` · `MIT` |
+| **[open-pcb-routing-benchmarks](https://github.com/GPSX-LAB/open-pcb-routing-benchmarks)** | 14-Board Fair Benchmark | Grades any PCB router on 14 pinned open-source KiCad boards (2L/4L/6L, `14/14` KiCad `10.0.6` Human Oracle pass) using official `kicad-cli` DRC, `99 mm` canary checks, and `S1`/`S2` tasks. | `Python` · `MIT` |
+| **[open-industrial-lp-benchmarks](https://github.com/GPSX-LAB/open-industrial-lp-benchmarks)** | Industrial LP Verification | Reproducible 5-industry LP benchmark suite comparing SciPy HiGHS against a zero-dependency browser JS 2-Phase Simplex solver (`<= 3.39e-16` max relative objective diff), with a **[Live GitHub Pages Runner](https://gpsx-lab.github.io/open-industrial-lp-benchmarks/)**. | `JavaScript` / `Python` · `MIT` |
 
 ---
 
 ## Verified Engineering Metrics
 
-![GPSX LAB — Verified Engineering Scope & Parity Metrics](./assets/gpsx-metrics-overview.svg)
+![GPSX LAB Verified Engineering Scope and Parity Metrics](./assets/gpsx-metrics-overview.svg)
 
 ---
 
 ## Industrial Optimization Suite (`gpsx.io`)
 
-Client-side least-cost formulation engines for metallurgists, plant engineers, and manufacturing teams—zero server uploads, full recipe privacy, and deterministic physical safety vetoes.
+Client-side least-cost formulation engines for metallurgists, plant engineers, and manufacturing teams. Calculations run inside your browser tab with hard physical safety limits and no server uploads.
 
 | Workbench | Domain & Application | Core Solver & Constraints | Live URL |
 | :--- | :--- | :--- | :--- |
-| **[Foundry Charge Optimizer](https://gpsx.io/foundry/)** | Induction & EAF Foundry Melting (`GJL-250`, `GJS-500-7`, `WCB`) | Metallic charge yield, elemental recovery (`C, Si, Mn`), late ferroalloy trim (`FeSi75`, `FeMn78`), and hard vetoes on `CE%`, `S`, `P`, and tramp `Cr`. | **[gpsx.io/foundry/](https://gpsx.io/foundry/)** |
+| **[Foundry Charge Optimizer](https://gpsx.io/foundry/)** | Induction & EAF Foundry Melting (`GJL-250`, `GJS-500-7`, `WCB`) | Metallic charge yield, elemental recovery (`C, Si, Mn`), late ferroalloy trim (`FeSi75`, `FeMn78`), and hard limits on `CE%`, `S`, `P`, and tramp `Cr`. | **[gpsx.io/foundry/](https://gpsx.io/foundry/)** |
 | **[Concrete Mix Optimizer](https://gpsx.io/concrete/)** | Ready-Mix Concrete Batching | Absolute-volume balance, aggregate moisture compensation, cementitious substitution (`Fly Ash`, `Slag`), and compressive strength / `W/B` gates. | **[gpsx.io/concrete/](https://gpsx.io/concrete/)** |
 | **[Coal Blend Optimizer](https://gpsx.io/coal/)** | Coking & Thermal Power Plants | Multi-coal linear optimization coupling pricing with ash fusion temperature (`ST`), `SO₂` limits, alkali fouling, and coke strength (`CSR`, `M40`). | **[gpsx.io/coal/](https://gpsx.io/coal/)** |
 | **[Feed Formulation Optimizer](https://gpsx.io/feed/)** | Livestock & Pet Food Manufacturing | Least-cost `NRC/AAFCO` nutritional formulation under amino acid ratios, `Ca:P` balance, mycotoxin safety caps, and inventory bounds. | **[gpsx.io/feed/](https://gpsx.io/feed/)** |
@@ -57,9 +57,9 @@ Client-side least-cost formulation engines for metallurgists, plant engineers, a
 
 ---
 
-## Connect & Commercial Inquiries
+## Connect and Commercial Inquiries
 
-- **Official Website & Live Suite:** [https://gpsx.io](https://gpsx.io)
-- **Live LP Benchmark Runner:** [gpsx-lab.github.io/open-industrial-lp-benchmarks](https://gpsx-lab.github.io/open-industrial-lp-benchmarks/)
-- **Lead Architect:** [@HaipingShi](https://github.com/HaipingShi)
-- **Support & Licensing:** `signal@gpsx.io` · **GPSX LAB LLC (Wyoming, USA)**
+- **Official Website & Live Suite**: [https://gpsx.io](https://gpsx.io)
+- **Live LP Benchmark Runner**: [gpsx-lab.github.io/open-industrial-lp-benchmarks](https://gpsx-lab.github.io/open-industrial-lp-benchmarks/)
+- **Lead Architect**: [@HaipingShi](https://github.com/HaipingShi)
+- **Support & Licensing**: `signal@gpsx.io` (GPSX LAB LLC, Wyoming, USA)
