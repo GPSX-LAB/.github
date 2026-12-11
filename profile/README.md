@@ -1,8 +1,8 @@
 # GPSX LAB
 
-[Open Source](#open-source-repositories) · [Live Suite](#industrial-optimization-suite-gpsxio) · [Architecture](#architecture) · [Metrics](#verified-engineering-metrics) · [Connect](#connect-and-commercial-inquiries)
+[Open Source](#open-source-repositories) · [Live Suite](#industrial-calculators-on-gpsxio) · [Architecture](#architecture) · [Metrics](#verified-engineering-metrics) · [Connect](#connect-and-commercial-inquiries)
 
-![GPSX LAB Deterministic Hardware/EDA Tooling and Industrial Optimization](./assets/gpsx-lab-banner.png)
+![GPSX LAB Hardware, EDA Tooling, and Industrial Optimization](./assets/gpsx-lab-banner.png)
 
 <p align="center">
   <a href="https://gpsx.io"><img alt="gpsx.io" src="https://img.shields.io/badge/suite-gpsx.io-2563eb?style=for-the-badge&labelColor=111827"></a>
@@ -12,17 +12,17 @@
   <a href="https://gpsx.io/terms"><img alt="Entity" src="https://img.shields.io/badge/GPSX%20LAB%20LLC-Wyoming%20USA-374151?style=for-the-badge&labelColor=111827"></a>
 </p>
 
-**GPSX LAB LLC** ([gpsx.io](https://gpsx.io)) builds local-first engineering software in two areas: **Hardware and EDA Tooling** (early product spec alignment, KiCad 10 PCB auto-routing, and open routing benchmarks) and **Industrial Process Optimization** (browser-native linear programming workbenches with zero external dependencies).
+**GPSX LAB LLC** ([gpsx.io](https://gpsx.io)) builds local-first engineering software in two areas: **Hardware and EDA Tooling** (early product spec alignment, KiCad 10 PCB auto-routing, and open routing benchmarks) and **Industrial Process Optimization**. The industrial suite provides browser-based calculators that replace fragile Excel Solver sheets with no server uploads.
 
 - **Math Solvers First, Bounded AI**: Solvers, geometry clearance checks, and DRC rules run deterministically. LLMs only parse unstructured text, propose typed `SpecPatch` edits, or explain diagnostics.
 - **Explicit Data Contracts**: Versioned schemas (`ProductSpec` JSON in OhMyHardware, `JSON IR v1.0` in TraceForge, and standard LP matrices in Benchmarks) separate UI, verification, and solver cores.
-- **Local-First Verification**: Solvers run on your machine or inside your browser tab, checked against reference oracles (`SciPy HiGHS` and `kicad-cli pcb drc`), so proprietary plant recipes and PCB layouts stay private.
+- **Local-First Verification**: Solvers run on your machine or inside your browser tab, checked against reference oracles (`SciPy HiGHS` and `kicad-cli pcb drc`). Proprietary plant recipes and PCB layouts stay private.
 
 ---
 
 ## Architecture
 
-![GPSX LAB Deterministic Engineering Architecture](./assets/gpsx-ecosystem-architecture.svg)
+![GPSX LAB Engineering Architecture](./assets/gpsx-ecosystem-architecture.svg)
 
 ---
 
@@ -33,7 +33,7 @@
 | **[ohmyhardware](https://github.com/GPSX-LAB/ohmyhardware)** | Early Hardware Product Alignment | Syncs 3D enclosures, 2D engineering sketches, PCB clearance checks, screen UX states, and offline HTML spec exports from one `ProductSpec` JSON file. | `TypeScript` · `MIT` |
 | **[traceforge](https://github.com/GPSX-LAB/traceforge)** | KiCad 10 PCB Auto-Router | Deterministic KiCad 10 PCB auto-router (no Java or DSN/SES roundtrips), `/tmp` `.kicad_pcb`/`.kicad_pro`/`.kicad_dru` rule staging, silkscreen solver, and `kicad-cli` DRC verification. | `Python` · `MIT` |
 | **[open-pcb-routing-benchmarks](https://github.com/GPSX-LAB/open-pcb-routing-benchmarks)** | 14-Board Fair Benchmark | Grades any PCB router on 14 pinned open-source KiCad boards (2L/4L/6L, `14/14` KiCad `10.0.6` Human Oracle pass) using official `kicad-cli` DRC, `99 mm` canary checks, and `S1`/`S2` tasks. | `Python` · `MIT` |
-| **[open-industrial-lp-benchmarks](https://github.com/GPSX-LAB/open-industrial-lp-benchmarks)** | Industrial LP Verification | Reproducible 5-industry LP benchmark suite comparing SciPy HiGHS against a zero-dependency browser JS 2-Phase Simplex solver (`<= 3.39e-16` max relative objective diff), with a **[Live GitHub Pages Runner](https://gpsx-lab.github.io/open-industrial-lp-benchmarks/)**. | `JavaScript` / `Python` · `MIT` |
+| **[open-industrial-lp-benchmarks](https://github.com/GPSX-LAB/open-industrial-lp-benchmarks)** | Industrial LP Verification | 5-industry LP and 2-shift MILP benchmark suite comparing SciPy HiGHS against plain browser JS 2-Phase Simplex (`<= 3.39e-16` max relative diff), with a **[Live GitHub Pages Runner](https://gpsx-lab.github.io/open-industrial-lp-benchmarks/)**. | `JavaScript` / `Python` · `MIT` |
 
 ---
 
@@ -43,9 +43,9 @@
 
 ---
 
-## Industrial Optimization Suite (`gpsx.io`)
+## Industrial Calculators on gpsx.io
 
-Client-side least-cost formulation engines for metallurgists, plant engineers, and manufacturing teams. Calculations run inside your browser tab with hard physical safety limits and no server uploads.
+Browser-based least-cost formulation calculators for metallurgists, plant engineers, and manufacturing teams, replacing fragile Excel Solver sheets. Calculations run inside your browser tab with hard physical safety limits and no server uploads. Open any calculator below to test built-in plant presets, or run the open LP benchmark suite first.
 
 | Workbench | Domain & Application | Core Solver & Constraints | Live URL |
 | :--- | :--- | :--- | :--- |
