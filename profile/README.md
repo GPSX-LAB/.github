@@ -12,7 +12,7 @@
   <a href="https://gpsx.io/terms"><img alt="Entity" src="https://img.shields.io/badge/GPSX%20LAB%20LLC-Wyoming%20USA-374151?style=for-the-badge&labelColor=111827"></a>
 </p>
 
-**GPSX LAB LLC** ([gpsx.io](https://gpsx.io)) builds local-first engineering software in two areas: **Hardware and EDA Tooling** (early product spec alignment, KiCad 10 PCB routing bridges, and open routing benchmarks) and **Industrial Process Optimization** (browser-native linear programming workbenches with zero external dependencies).
+**GPSX LAB LLC** ([gpsx.io](https://gpsx.io)) builds local-first engineering software in two areas: **Hardware and EDA Tooling** (early product spec alignment, KiCad 10 PCB auto-routing, and open routing benchmarks) and **Industrial Process Optimization** (browser-native linear programming workbenches with zero external dependencies).
 
 - **Math Solvers First, Bounded AI**: Solvers, geometry clearance checks, and DRC rules run deterministically. LLMs only parse unstructured text, propose typed `SpecPatch` edits, or explain diagnostics.
 - **Explicit Data Contracts**: Versioned schemas (`ProductSpec` JSON in OhMyHardware, `JSON IR v1.0` in TraceForge, and standard LP matrices in Benchmarks) separate UI, verification, and solver cores.
@@ -31,7 +31,7 @@
 | Repository | Domain | What It Solves | Stack & License |
 | :--- | :--- | :--- | :--- |
 | **[ohmyhardware](https://github.com/GPSX-LAB/ohmyhardware)** | Early Hardware Product Alignment | Syncs 3D enclosures, 2D engineering sketches, PCB clearance checks, screen UX states, and offline HTML spec exports from one `ProductSpec` JSON file. | `TypeScript` · `MIT` |
-| **[traceforge](https://github.com/GPSX-LAB/traceforge)** | KiCad 10 Routing Bridge | Exports KiCad 10 boards to `JSON IR v1.0`, stages `.kicad_pcb`/`.kicad_pro`/`.kicad_dru` safely in `/tmp`, writes routes back into KiCad, and cross-checks against `kicad-cli` DRC. | `Python` · `MIT` |
+| **[traceforge](https://github.com/GPSX-LAB/traceforge)** | KiCad 10 PCB Auto-Router | Deterministic KiCad 10 PCB auto-router (no Java or DSN/SES roundtrips), `/tmp` `.kicad_pcb`/`.kicad_pro`/`.kicad_dru` rule staging, silkscreen solver, and `kicad-cli` DRC verification. | `Python` · `MIT` |
 | **[open-pcb-routing-benchmarks](https://github.com/GPSX-LAB/open-pcb-routing-benchmarks)** | 14-Board Fair Benchmark | Grades any PCB router on 14 pinned open-source KiCad boards (2L/4L/6L, `14/14` KiCad `10.0.6` Human Oracle pass) using official `kicad-cli` DRC, `99 mm` canary checks, and `S1`/`S2` tasks. | `Python` · `MIT` |
 | **[open-industrial-lp-benchmarks](https://github.com/GPSX-LAB/open-industrial-lp-benchmarks)** | Industrial LP Verification | Reproducible 5-industry LP benchmark suite comparing SciPy HiGHS against a zero-dependency browser JS 2-Phase Simplex solver (`<= 3.39e-16` max relative objective diff), with a **[Live GitHub Pages Runner](https://gpsx-lab.github.io/open-industrial-lp-benchmarks/)**. | `JavaScript` / `Python` · `MIT` |
 
