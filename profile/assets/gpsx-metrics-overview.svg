@@ -20,10 +20,10 @@
   <rect x="0" y="0" width="1040" height="64" fill="#102d5d"/>
   <rect x="20" y="20" width="8" height="24" rx="4" fill="#38bdf8"/>
   <text x="40" y="31" font-size="18" font-weight="700" fill="#ffffff">GPSX LAB — Verified Engineering Scope &amp; Parity Metrics</text>
-  <text x="40" y="49" font-size="12" fill="#bfdbfe">Repository-backed facts across ProtoAlign, TraceForge, and Open Industrial LP Benchmarks</text>
+  <text x="40" y="49" font-size="12" fill="#bfdbfe">Repository-backed facts across OhMyHardware, TraceForge, and Open Industrial LP Benchmarks</text>
   <rect x="24" y="84" width="316" height="236" rx="12" fill="#ffffff" stroke="#ccdbef" stroke-width="1.5"/>
   <rect x="24" y="84" width="316" height="6" rx="3" fill="#2563eb"/>
-  <text x="40" y="114" font-size="15.5" font-weight="700" fill="#102d5d">ProtoAlign</text>
+  <text x="40" y="114" font-size="15.5" font-weight="700" fill="#102d5d">OhMyHardware</text>
   <text x="40" y="132" font-size="11.5" fill="#475569">Hardware Definition Workbench (v0.1.0)</text>
   <rect x="40" y="146" width="284" height="34" rx="6" fill="#eff6ff" stroke="#e2e8f0"/>
   <rect x="40" y="146" width="4" height="34" rx="2" fill="#2563eb"/>
@@ -44,7 +44,7 @@
   <rect x="362" y="84" width="316" height="236" rx="12" fill="#ffffff" stroke="#ccdbef" stroke-width="1.5"/>
   <rect x="362" y="84" width="316" height="6" rx="3" fill="#b45309"/>
   <text x="378" y="114" font-size="15.5" font-weight="700" fill="#102d5d">TraceForge</text>
-  <text x="378" y="132" font-size="11.5" fill="#475569">KiCad 10 Open-Core Router &amp; DRC</text>
+  <text x="378" y="132" font-size="11.5" fill="#475569">KiCad 10 Routing Adapter &amp; DRC</text>
   <rect x="378" y="146" width="284" height="34" rx="6" fill="#fffbeb" stroke="#e2e8f0"/>
   <rect x="378" y="146" width="4" height="34" rx="2" fill="#b45309"/>
   <text x="390" y="167" font-size="11.5" font-weight="600" fill="#334155">OSS Corpus</text>

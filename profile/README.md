@@ -15,7 +15,7 @@
 **GPSX LAB LLC** ([gpsx.io](https://gpsx.io)) builds deterministic, local-first engineering software across two lines: **Hardware & EDA Tooling** (concept alignment, KiCad 10 PCB routing adapters, and differential DRC verification) and **Industrial Process Optimization** (zero-dependency, browser-native linear programming workbenches).
 
 - **Axiom 1 — Deterministic Math First, AI at the Edges**: Solvers, DRC kernels, and geometry checks execute deterministically; LLMs are bounded to unstructured parsing, typed patch proposals, and diagnostic explanations.
-- **Axiom 2 — Versioned Contract Boundaries**: Explicit schemas (`ProductSpec` JSON in ProtoAlign, `JSON IR v1.0` in TraceForge, and standard LP matrices in Benchmarks) decouple UI, verification, and solver cores.
+- **Axiom 2 — Versioned Contract Boundaries**: Explicit schemas (`ProductSpec` JSON in OhMyHardware, `JSON IR v1.0` in TraceForge, and standard LP matrices in Benchmarks) decouple UI, verification, and solver cores.
 - **Axiom 3 — Local-First & Differentially Verified**: Browser-native solvers and reference oracles (`SciPy HiGHS`, `kicad-cli pcb drc`) keep proprietary recipes and PCB layouts private and reproducible.
 
 ---
@@ -30,8 +30,8 @@
 
 | Repository | Domain | Highlights | Stack & License |
 | :--- | :--- | :--- | :--- |
-| **[protoalign](https://github.com/GPSX-LAB/protoalign)** | Hardware Product Definition & Concept Alignment | Single `ProductSpec` JSON source of truth syncing Three.js 3D enclosure & exploded views, Rough.js engineering sketches, PCB spatial/clearance checks, screen UX simulator, bounded ReAct design chat, and standalone offline HTML spec export. | `TypeScript` · `MIT` |
-| **[traceforge](https://github.com/GPSX-LAB/traceforge)** | KiCad 10 PCB Routing & DRC Verification (Open-Core) | Deterministic KiCad 10 `pcbnew` adapter, versioned EDA-agnostic JSON IR v1 spec (`schema_version = "1.0"`), 14-board open-source KiCad benchmark corpus, differential DRC harness (`verify-drc` vs `kicad-cli pcb drc`), and installer for the precompiled Rust routing core (`router-cli`). | `Python` · `MIT` |
+| **[ohmyhardware](https://github.com/GPSX-LAB/ohmyhardware)** | Hardware Product Definition & Concept Alignment | Single `ProductSpec` JSON source of truth syncing Three.js 3D enclosure & exploded views, Rough.js engineering sketches, PCB spatial/clearance checks, screen UX simulator, bounded ReAct design chat, and standalone offline HTML spec export. | `TypeScript` · `MIT` |
+| **[traceforge](https://github.com/GPSX-LAB/traceforge)** | KiCad 10 PCB Routing Adapter & DRC Verification | Deterministic KiCad 10 `pcbnew` adapter, versioned EDA-agnostic JSON IR v1 spec (`schema_version = "1.0"`), 14-board open-source KiCad benchmark corpus, differential DRC harness (`verify-drc` vs `kicad-cli pcb drc`), and CLI installer for the native `router-cli` engine. | `Python` · `MIT` |
 | **[open-pcb-routing-benchmarks](https://github.com/GPSX-LAB/open-pcb-routing-benchmarks)** | Router-Agnostic KiCad 10 PCB Benchmarks | 14 pinned open-source KiCad boards (2L/4L/6L, `14/14` KiCad `10.0.6` Human Oracle pass), deterministic `kicad-cli pcb drc` + `99 mm` DRU canary judge, `S1`/`S2` copper stripping, JLCPCB DFM checks, and pluggable runner adapters (Oracle, FreeRouting, TraceForge, custom CLI). | `Python` · `MIT` |
 | **[open-industrial-lp-benchmarks](https://github.com/GPSX-LAB/open-industrial-lp-benchmarks)** | Industrial Linear Programming Verification | Reproducible 5-industry LP benchmark suite (foundry, coal, concrete, feed, CNC) comparing SciPy HiGHS against a zero-dependency browser JS 2-Phase Simplex solver (`<= 3.39e-16` max relative objective diff), with a **[Live GitHub Pages Runner](https://gpsx-lab.github.io/open-industrial-lp-benchmarks/)**. | `JavaScript` / `Python` · `MIT` |
 

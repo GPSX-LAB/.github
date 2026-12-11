@@ -28,7 +28,7 @@
   <text x="456.5" y="113" font-size="10.5" font-family="Menlo, Consolas, 'SFMono-Regular', monospace" font-weight="700" text-anchor="middle" fill="#2563eb">MIT · OSS</text>
   <text x="40" y="133" font-size="11.5" fill="#475569">Deterministic concept alignment, routing &amp; DRC</text>
   <circle cx="46" cy="152" r="2.5" fill="#2563eb"/>
-  <text x="56" y="156" font-size="11.5" fill="#334155">protoalign — Single ProductSpec JSON across 6 views</text>
+  <text x="56" y="156" font-size="11.5" fill="#334155">ohmyhardware — Single ProductSpec JSON across 6 views</text>
   <circle cx="46" cy="172" r="2.5" fill="#2563eb"/>
   <text x="56" y="176" font-size="11.5" fill="#334155">Three.js 3D enclosure, Rough.js sketch &amp; PCB check</text>
   <circle cx="46" cy="192" r="2.5" fill="#2563eb"/>
@@ -65,6 +65,6 @@
   <line x1="774" y1="398" x2="774" y2="428" stroke="#475569" stroke-width="2" marker-end="url(#arr-navy)"/>
   <rect x="24" y="434" width="992" height="66" rx="12" fill="#102d5d"/>
   <text x="44" y="460" font-size="14" font-weight="700" fill="#ffffff">Differential Verification &amp; Local-First Execution Core</text>
-  <text x="44" y="482" font-size="11" font-family="Menlo, Consolas, 'SFMono-Regular', monospace" fill="#93c5fd">8 tsx Suites (ProtoAlign)  |  14-Board Diff DRC vs kicad-cli (TraceForge)  |  50x HiGHS Parity (LP Benchmarks)</text>
+  <text x="44" y="482" font-size="11" font-family="Menlo, Consolas, 'SFMono-Regular', monospace" fill="#93c5fd">8 tsx Suites (OhMyHardware)  |  14-Board Diff DRC vs kicad-cli (TraceForge)  |  50x HiGHS Parity (LP Benchmarks)</text>
 </g>
 </svg>
